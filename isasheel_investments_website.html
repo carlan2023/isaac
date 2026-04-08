@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Isasheel Investments Limited — Professional bid and proposal writing services in Kampala, Uganda. Government tenders, grant proposals, RFPs, and more."/>
+<title>Isasheel Investments Limited | Bid & Proposal Writing Experts — Kampala, Uganda</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style>
+/* ===== RESET & ROOT ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:#C85B1A;
+  --orange-lt:#E8743A;
+  --orange-pale:#FEF0E8;
+  --brown:#4A2008;
+  --brown-md:#7A3B14;
+  --cream:#FDF8F3;
+  --cream2:#F5EDE0;
+  --white:#FFFFFF;
+  --text:#1C0E06;
+  --muted:#6B5040;
+  --border:#E2CDB8;
+  --shadow:rgba(74,32,8,0.08);
+  --ff-head:'Playfair Display',Georgia,serif;
+  --ff-body:'DM Sans','Trebuchet MS',sans-serif;
+  --nav-h:72px;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-body);color:var(--text);background:var(--white);font-size:16px;line-height:1.7;overflow-x:hidden}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--orange);border-radius:3px}
+
+/* ===== NAV ===== */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(255,255,255,0.97);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--border);padding:0 6vw;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;transition:box-shadow 0.3s}
+.nav.scrolled{box-shadow:0 2px 20px var(--shadow)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:46px;height:46px;background:var(--orange);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-mark svg{width:26px;height:26px}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo-name{font-family:var(--ff-head);font-size:18px;font-weight:700;color:var(--brown);letter-spacing:0.01em}
+.logo-sub{font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--orange);font-weight:600}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;transition:color 0.2s;letter-spacing:0.02em}
+.nav-links a:hover{color:var(--orange)}
+.nav-cta{background:var(--orange);color:#fff;border:none;font-family:var(--ff-body);font-weight:600;font-size:13px;letter-spacing:0.07em;text-transform:uppercase;padding:11px 24px;border-radius:4px;cursor:pointer;transition:background 0.2s}
+.nav-cta:hover{background:var(--brown-md)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--brown);border-radius:2px;transition:all 0.3s}
+.mobile-menu{display:none;position:fixed;top:var(--nav-h);left:0;right:0;background:#fff;border-bottom:1.5px solid var(--border);padding:20px 6vw 28px;z-index:199;box-shadow:0 8px 30px var(--shadow)}
+.mobile-menu a{display:block;padding:12px 0;font-size:16px;color:var(--text);text-decoration:none;font-weight:500;border-bottom:1px solid var(--border)}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu .m-cta{display:block;margin-top:16px;background:var(--orange);color:#fff;text-align:center;padding:14px;border-radius:4px;font-weight:600;font-size:14px;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;border:none;width:100%;font-family:var(--ff-body)}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-block;text-decoration:none;font-family:var(--ff-body);font-weight:600;border-radius:4px;cursor:pointer;transition:all 0.2s;border:none;font-size:14px;letter-spacing:0.06em;text-transform:uppercase}
+.btn-orange{background:var(--orange);color:#fff;padding:13px 30px}
+.btn-orange:hover{background:var(--brown-md);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--orange);border:2px solid var(--orange);padding:12px 30px}
+.btn-outline:hover{background:var(--orange);color:#fff;transform:translateY(-1px)}
+.btn-white{background:#fff;color:var(--orange);padding:13px 30px}
+.btn-white:hover{background:var(--cream2);color:var(--brown)}
+
+/* ===== HERO ===== */
+.hero{padding:calc(var(--nav-h) + 72px) 6vw 80px;background:var(--cream);display:flex;gap:64px;align-items:center;flex-wrap:wrap}
+.hero-left{flex:1;min-width:280px}
+.hero-eyebrow{font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:var(--orange);margin-bottom:20px;font-weight:600;display:flex;align-items:center;gap:12px}
+.hero-eyebrow::before{content:'';display:block;width:28px;height:2px;background:var(--orange);flex-shrink:0}
+.hero h1{font-family:var(--ff-head);font-size:clamp(38px,5.5vw,66px);font-weight:700;line-height:1.07;color:var(--brown);margin-bottom:22px}
+.hero h1 span{color:var(--orange);font-style:italic}
+.hero-sub{font-size:17px;color:var(--muted);max-width:510px;margin-bottom:38px;line-height:1.8;font-weight:300}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-right{flex:0 0 340px;min-width:280px}
+.hero-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:32px;box-shadow:0 4px 28px var(--shadow)}
+.hcard-head{display:flex;align-items:center;gap:10px;margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.hcard-dot{width:10px;height:10px;border-radius:50%;background:var(--orange);flex-shrink:0}
+.hcard-title{font-family:var(--ff-head);font-size:15px;color:var(--brown);font-weight:700}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.stat-box{background:var(--cream);border-radius:7px;padding:14px 8px;text-align:center;border:1px solid var(--border)}
+.stat-num{font-family:var(--ff-head);font-size:26px;font-weight:700;color:var(--orange)}
+.stat-lbl{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-top:3px;line-height:1.3}
+.badge-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.badge{background:var(--cream2);color:var(--brown-md);font-size:11px;padding:5px 12px;border-radius:20px;font-weight:600;border:1px solid var(--border)}
+.reg-note{padding:12px 14px;background:var(--cream);border-radius:6px;border-left:3px solid var(--orange);font-size:11px;color:var(--muted);line-height:1.6}
+.reg-note strong{color:var(--brown-md);display:block;margin-bottom:2px}
+
+/* ===== TRUST STRIP ===== */
+.trust-strip{background:var(--brown);padding:18px 6vw;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.trust-label{color:rgba(255,255,255,0.45);font-size:11px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+.trust-item{color:rgba(255,255,255,0.82);font-size:13px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.trust-dot{width:5px;height:5px;border-radius:50%;background:var(--orange-lt);flex-shrink:0}
+
+/* ===== SECTIONS ===== */
+section{padding:88px 6vw}
+.sec-label{font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.sec-label::before{content:'';display:block;width:20px;height:2px;background:var(--orange);flex-shrink:0}
+.sec-title{font-family:var(--ff-head);font-size:clamp(28px,3.5vw,46px);font-weight:700;color:var(--brown);line-height:1.1;margin-bottom:14px}
+.sec-title em{color:var(--orange);font-style:italic}
+.sec-sub{font-size:16px;color:var(--muted);max-width:580px;margin-bottom:52px;line-height:1.8;font-weight:300}
+
+/* ===== SERVICES ===== */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.svc-card{background:var(--cream);border:1.5px solid var(--border);border-radius:10px;padding:32px;transition:border-color 0.25s,transform 0.22s,box-shadow 0.22s}
+.svc-card:hover{border-color:var(--orange);transform:translateY(-4px);box-shadow:0 8px 28px var(--shadow)}
+.svc-icon{width:50px;height:50px;background:var(--orange);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.svc-icon svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc-card h3{font-family:var(--ff-head);font-size:18px;color:var(--brown);margin-bottom:10px}
+.svc-card p{font-size:14px;color:var(--muted);line-height:1.75}
+
+/* ===== SECTORS ===== */
+.sector-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.sector-pill{background:var(--white);border:1.5px solid var(--border);border-radius:8px;padding:18px 16px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500;color:var(--brown-md);transition:border-color 0.2s,background 0.2s;cursor:default}
+.sector-pill:hover{border-color:var(--orange);background:var(--orange-pale)}
+.sector-pill svg{width:20px;height:20px;stroke:var(--orange);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+/* ===== PROCESS ===== */
+.steps{max-width:720px;display:flex;flex-direction:column}
+.step{display:flex;gap:28px;padding:30px 0;border-bottom:1px solid var(--border)}
+.step:last-child{border-bottom:none}
+.step-circle{width:48px;height:48px;border-radius:50%;background:var(--orange);color:#fff;font-family:var(--ff-head);font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.step h3{font-family:var(--ff-head);font-size:19px;color:var(--brown);margin-bottom:6px}
+.step p{font-size:14px;color:var(--muted);line-height:1.75}
+
+/* ===== WHY US ===== */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.why-card{border-left:3px solid var(--orange);padding:22px 22px 22px 26px;background:var(--cream);border-radius:0 8px 8px 0}
+.why-card h3{font-family:var(--ff-head);font-size:17px;color:var(--brown);margin-bottom:8px}
+.why-card p{font-size:14px;color:var(--muted);line-height:1.75}
+
+/* ===== TESTIMONIALS ===== */
+.testi-bg{background:var(--brown)}
+.testi-bg .sec-label{color:var(--orange-lt)}
+.testi-bg .sec-title{color:#fff}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:44px}
+.testi-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.13);border-radius:10px;padding:30px}
+.testi-text{font-family:var(--ff-head);font-style:italic;font-size:15px;color:rgba(255,255,255,0.88);margin-bottom:22px;line-height:1.8}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-av{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0}
+.testi-nm{font-size:13px;font-weight:600;color:#fff}
+.testi-rl{font-size:12px;color:rgba(255,255,255,0.48)}
+
+/* ===== CTA SECTION ===== */
+.cta-sec{background:var(--orange);padding:88px 6vw;text-align:center}
+.cta-sec h2{font-family:var(--ff-head);font-size:clamp(28px,4vw,46px);color:#fff;margin-bottom:16px}
+.cta-sec p{color:rgba(255,255,255,0.85);font-size:17px;max-width:480px;margin:0 auto 36px;font-weight:300}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta-contact{margin-top:28px;font-size:13px;color:rgba(255,255,255,0.7)}
+.cta-contact a{color:rgba(255,255,255,0.9);text-decoration:none}
+.cta-contact a:hover{color:#fff;text-decoration:underline}
+
+/* ===== FOOTER ===== */
+footer{background:var(--text);padding:56px 6vw 24px}
+.footer-top{display:flex;gap:52px;flex-wrap:wrap;margin-bottom:44px}
+.footer-brand-desc{font-size:13px;color:rgba(255,255,255,0.42);margin-top:12px;max-width:230px;line-height:1.65}
+.footer-reg{font-size:11px;color:rgba(255,255,255,0.25);margin-top:8px;line-height:1.6}
+.footer-col h4{font-size:11px;text-transform:uppercase;letter-spacing:0.14em;color:var(--orange-lt);margin-bottom:14px;font-weight:700}
+.footer-col a{display:block;font-size:13px;color:rgba(255,255,255,0.48);text-decoration:none;margin-bottom:9px;transition:color 0.2s}
+.footer-col a:hover{color:#fff}
+.footer-col p{font-size:13px;color:rgba(255,255,255,0.48);margin-bottom:7px;display:flex;align-items:center;gap:8px}
+.footer-col p svg{width:14px;height:14px;stroke:var(--orange-lt);fill:none;stroke-width:1.8;flex-shrink:0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;font-size:12px;color:rgba(255,255,255,0.25);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* ===== MODAL ===== */
+.overlay{display:none;position:fixed;inset:0;background:rgba(28,14,6,0.65);z-index:400;align-items:flex-start;justify-content:center;padding:20px;overflow-y:auto}
+.overlay.open{display:flex}
+.modal{background:#fff;border-radius:12px;width:100%;max-width:520px;padding:40px;position:relative;margin:auto}
+.modal-close{position:absolute;top:14px;right:16px;background:none;border:none;font-size:26px;cursor:pointer;color:var(--muted);line-height:1;transition:color 0.2s}
+.modal-close:hover{color:var(--orange)}
+.modal h2{font-family:var(--ff-head);font-size:24px;color:var(--brown);margin-bottom:6px}
+.modal-desc{font-size:14px;color:var(--muted);margin-bottom:26px;font-weight:300}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-size:12px;font-weight:600;color:var(--brown);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.07em}
+.fg input,.fg textarea,.fg select{width:100%;border:1.5px solid var(--border);border-radius:6px;padding:11px 14px;font-size:14px;font-family:var(--ff-body);color:var(--text);background:#fff;outline:none;transition:border-color 0.2s;-webkit-appearance:none;appearance:none}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(200,91,26,0.1)}
+.fg textarea{resize:vertical;min-height:90px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.submit-btn{width:100%;padding:15px;font-size:15px;border-radius:6px;background:var(--orange);color:#fff;border:none;font-family:var(--ff-body);font-weight:700;letter-spacing:0.07em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;margin-top:4px}
+.submit-btn:hover{background:var(--brown-md)}
+.submit-btn:disabled{background:var(--muted);cursor:not-allowed}
+.modal-footer-note{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+.success-box{display:none;text-align:center;padding:16px 0}
+.success-icon{width:60px;height:60px;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.success-icon svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.success-box h3{font-family:var(--ff-head);font-size:22px;color:var(--brown);margin-bottom:10px}
+.success-box p{font-size:14px;color:var(--muted);line-height:1.75;max-width:360px;margin:0 auto}
+.error-msg{background:#FEF0F0;border:1px solid #F5C5C5;border-radius:6px;padding:12px 14px;font-size:13px;color:#8B2020;margin-bottom:16px;display:none}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero-left>*{animation:fadeUp 0.6s ease both}
+.hero-eyebrow{animation-delay:0.1s}
+.hero h1{animation-delay:0.2s}
+.hero-sub{animation-delay:0.3s}
+.hero-btns{animation-delay:0.4s}
+.hero-right{animation:fadeUp 0.6s ease 0.5s both}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  .hero{padding:calc(var(--nav-h) + 48px) 5vw 60px;gap:40px}
+  .hero-right{flex:1 1 100%}
+  .fg-row{grid-template-columns:1fr}
+  .trust-strip{gap:14px}
+  section{padding:64px 5vw}
+  .footer-top{gap:32px}
+  .stat-num{font-size:22px}
+}
+@media(max-width:480px){
+  .hero h1{font-size:36px}
+  .cta-btns{flex-direction:column;align-items:center}
+  .modal{padding:28px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="mainNav">
+  <a class="logo" href="#">
+    <div class="logo-mark">
+      <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="3" y="1" width="13" height="17" rx="2" fill="rgba(255,255,255,0.22)" stroke="#fff" stroke-width="1.4"/>
+        <rect x="7" y="5" width="13" height="17" rx="2" fill="rgba(255,255,255,0.12)" stroke="#fff" stroke-width="1.4"/>
+        <line x1="10" y1="10" x2="17" y2="10" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+        <line x1="10" y1="13" x2="17" y2="13" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+        <line x1="10" y1="16" x2="14" y2="16" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="5" fill="#7A3B14" stroke="#fff" stroke-width="1.2"/>
+        <polyline points="20,17.5 20,20.5 22,22" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <span class="logo-name">Isasheel</span>
+      <span class="logo-sub">Investments Limited</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#sectors">Sectors</a>
+    <a href="#process">Process</a>
+    <a href="#why">Why Us</a>
+    <a href="#testimonials">Clients</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="nav-cta" onclick="openModal()">Get a Free Quote</button>
+  <button class="hamburger" id="menuBtn" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#sectors" onclick="closeMenu()">Sectors</a>
+  <a href="#process" onclick="closeMenu()">Process</a>
+  <a href="#why" onclick="closeMenu()">Why Us</a>
+  <a href="#testimonials" onclick="closeMenu()">Clients</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <button class="m-cta" onclick="closeMenu();openModal()">Get a Free Quote</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Bid &amp; Proposal Writing — Kampala, Uganda</div>
+    <h1>We write bids<br/>that <span>win contracts.</span></h1>
+    <p class="hero-sub">Isasheel Investments Limited delivers strategic, compliant, and persuasive proposals for government tenders, development grants, and private sector opportunities across Uganda and East Africa.</p>
+    <div class="hero-btns">
+      <button class="btn btn-orange" onclick="openModal()">Start Your Proposal</button>
+      <a class="btn btn-outline" href="#services">Our Services</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card">
+      <div class="hcard-head">
+        <div class="hcard-dot"></div>
+        <span class="hcard-title">Trusted across Uganda &amp; East Africa</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat-box"><div class="stat-num">87%</div><div class="stat-lbl">Win Rate</div></div>
+        <div class="stat-box"><div class="stat-num">200+</div><div class="stat-lbl">Proposals</div></div>
+        <div class="stat-box"><div class="stat-num">8+</div><div class="stat-lbl">Sectors</div></div>
+      </div>
+      <div class="badge-row">
+        <span class="badge">Gov't Tenders</span>
+        <span class="badge">Grant Writing</span>
+        <span class="badge">RFPs &amp; RFQs</span>
+        <span class="badge">EOIs</span>
+        <span class="badge">Bid Strategy</span>
+      </div>
+      <div class="reg-note">
+        <strong>Registered Company — Uganda</strong>
+        Isasheel Investments Limited · Reg. No. 80034093238368<br/>
+        Incorporated 12 February 2024 · Companies Act 2012
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <span class="trust-label">We serve:</span>
+  <div class="trust-item"><span class="trust-dot"></span>Uganda Government Agencies</div>
+  <div class="trust-item"><span class="trust-dot"></span>World Bank &amp; UN Projects</div>
+  <div class="trust-item"><span class="trust-dot"></span>NGOs &amp; Development Orgs</div>
+  <div class="trust-item"><span class="trust-dot"></span>Private Companies</div>
+  <div class="trust-item"><span class="trust-dot"></span>East African Businesses</div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--white)">
+  <div class="sec-label">What We Do</div>
+  <h2 class="sec-title">Proposal writing for <em>every opportunity</em></h2>
+  <p class="sec-sub">From first-time bidders to experienced firms, we bring the strategic expertise and professional writing that gives your bid a winning edge.</p>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg></div>
+      <h3>Tender Responses</h3>
+      <p>Complete, compliant, and compelling responses to government and private sector tender documents — structured to score maximum marks under any evaluation framework.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <h3>Expression of Interest</h3>
+      <p>Strategic EOI documents that position your organisation as the standout candidate before the full tender stage even opens.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h3>Grant Proposals</h3>
+      <p>Tailored grant applications aligned to donor and funder priorities — for development organisations, NGOs, SMEs, and community groups across Uganda.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <h3>RFP &amp; RFQ Responses</h3>
+      <p>Professionally structured responses to Requests for Proposals and Quotations that satisfy every compliance requirement and evaluator expectation.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <h3>Bid Strategy Consulting</h3>
+      <p>Pre-bid analysis, win-theme development, and competitive positioning strategy — before a single word of your proposal is written.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+      <h3>Review &amp; Editing</h3>
+      <p>Expert review of your draft proposals — strengthening arguments, closing compliance gaps, and sharpening your message before the submission deadline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section id="sectors" style="background:var(--cream)">
+  <div class="sec-label">Industries We Serve</div>
+  <h2 class="sec-title">Multi-sector <em>expertise</em></h2>
+  <p class="sec-sub">We bring deep familiarity with what evaluators in each sector look for — so your proposal speaks their language from page one.</p>
+  <div class="sector-grid">
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Construction &amp; Works</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Information Technology</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Health &amp; Pharmaceuticals</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>NGOs &amp; Development</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h11a2 2 0 012 2v3"/><rect x="9" y="11" width="14" height="10" rx="2"/></svg>Consulting Services</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>Supply &amp; Logistics</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security Services</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>Education &amp; Training</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Agriculture &amp; Agribusiness</div>
+    <div class="sector-pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>International Development</div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="background:var(--white)">
+  <div class="sec-label">How It Works</div>
+  <h2 class="sec-title">From brief to submission — <em>five clear steps</em></h2>
+  <p class="sec-sub">A structured, transparent process that keeps you in control and delivers a polished, winning proposal on time, every time.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-circle">1</div>
+      <div><h3>Discovery Call</h3><p>We learn your business, the opportunity, and what genuinely sets you apart from competitors. No templates — every proposal starts with deep understanding of your strengths.</p></div>
+    </div>
+    <div class="step">
+      <div class="step-circle">2</div>
+      <div><h3>Strategy &amp; Win Themes</h3><p>We analyse the tender documents and develop the core narrative and win themes that will drive your entire response through the evaluation process.</p></div>
+    </div>
+    <div class="step">
+      <div class="step-circle">3</div>
+      <div><h3>Writing &amp; Drafting</h3><p>Our specialists produce a full draft aligned to the evaluation criteria. You review, provide feedback, and we refine together until it is exactly right.</p></div>
+    </div>
+    <div class="step">
+      <div class="step-circle">4</div>
+      <div><h3>Quality &amp; Compliance Review</h3><p>Every document goes through a rigorous compliance checklist, careful proofreading, and a final quality review before it leaves our desk.</p></div>
+    </div>
+    <div class="step">
+      <div class="step-circle">5</div>
+      <div><h3>Submission Ready</h3><p>You receive a polished, complete proposal package — formatted, checked, and ready for submission on time, every time. No surprises, no last-minute panic.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" style="background:var(--cream)">
+  <div class="sec-label">Why Choose Isasheel</div>
+  <h2 class="sec-title">The difference <em>expertise</em> makes</h2>
+  <p class="sec-sub">We are not generalist writers. We are bid specialists — and that distinction matters every time a contract is on the line.</p>
+  <div class="why-grid">
+    <div class="why-card"><h3>Multi-Sector Knowledge</h3><p>We write across construction, ICT, health, consulting, logistics, NGOs and more — with a sharp understanding of what evaluators in each sector reward.</p></div>
+    <div class="why-card"><h3>Deadlines Guaranteed</h3><p>Tender deadlines are immovable. We have never missed one. Our entire process is structured around your submission date from day one.</p></div>
+    <div class="why-card"><h3>No Templates, Ever</h3><p>Every proposal is written from scratch for your specific opportunity. Cookie-cutter content loses bids — distinctive, tailored writing wins them.</p></div>
+    <div class="why-card"><h3>Fully Compliant Output</h3><p>We read every line of the tender documents so nothing is missed. Compliance is the foundation — persuasion is what we build on top of it.</p></div>
+    <div class="why-card"><h3>Local &amp; Regional Expertise</h3><p>We understand Ugandan and East African procurement — PPDA requirements, donor frameworks, and government evaluation standards inside-out.</p></div>
+    <div class="why-card"><h3>Full Transparency</h3><p>You own every word. We collaborate closely, keep you informed at every stage, and never submit content you haven't seen and approved first.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-bg" id="testimonials">
+  <div class="sec-label">Client Stories</div>
+  <h2 class="sec-title">Contracts won</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <p class="testi-text">"We had lost the same government contract three years running. After engaging Isasheel, we not only won it — we scored highest in the technical evaluation."</p>
+      <div class="testi-author"><div class="testi-av">AM</div><div><div class="testi-nm">A. Mutebi</div><div class="testi-rl">CEO, Infrastructure Firm — Kampala</div></div></div>
+    </div>
+    <div class="testi-card">
+      <p class="testi-text">"The strategy session alone was worth it. They identified gaps in our approach we had missed for years. The grant came through within six weeks of submission."</p>
+      <div class="testi-author"><div class="testi-av">SK</div><div><div class="testi-nm">S. Kabanda</div><div class="testi-rl">Director, Development NGO — Uganda</div></div></div>
+    </div>
+    <div class="testi-card">
+      <p class="testi-text">"Professional, fast, and they genuinely understand procurement in Uganda. Our bid win rate has more than doubled since we started working with this team."</p>
+      <div class="testi-author"><div class="testi-av">PO</div><div><div class="testi-nm">P. Ochwo</div><div class="testi-rl">Managing Director, ICT Solutions Ltd</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec" id="contact">
+  <h2>Ready to write a winning bid?</h2>
+  <p>Tell us about your opportunity. We will respond within 24 hours with a clear plan and competitive quote — no obligation.</p>
+  <div class="cta-btns">
+    <button class="btn btn-white" onclick="openModal()">Get a Free Quote</button>
+    <a class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border:2px solid rgba(255,255,255,0.45);padding:12px 30px;font-size:14px;letter-spacing:0.06em;text-transform:uppercase;font-weight:600;border-radius:4px;text-decoration:none" href="tel:+256702698181">Call Us Now</a>
+  </div>
+  <p class="cta-contact">
+    <a href="mailto:info.ishasheel@gmail.com">info.ishasheel@gmail.com</a>
+    &nbsp;·&nbsp;
+    <a href="tel:+256702698181">+256 702 698 181</a>
+    &nbsp;/&nbsp;
+    <a href="tel:+256705121293">+256 705 121 293</a>
+    &nbsp;·&nbsp; Kampala, Uganda
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <a class="logo" href="#" style="margin-bottom:10px;display:inline-flex">
+        <div class="logo-mark">
+          <svg viewBox="0 0 26 26" fill="none"><rect x="3" y="1" width="13" height="17" rx="2" fill="rgba(255,255,255,0.2)" stroke="#fff" stroke-width="1.4"/><rect x="7" y="5" width="13" height="17" rx="2" fill="rgba(255,255,255,0.1)" stroke="#fff" stroke-width="1.4"/><line x1="10" y1="10" x2="17" y2="10" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><line x1="10" y1="13" x2="17" y2="13" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><line x1="10" y1="16" x2="14" y2="16" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="logo-text"><span class="logo-name" style="color:#FDF8F3">Isasheel</span><span class="logo-sub" style="color:var(--orange-lt)">Investments Limited</span></div>
+      </a>
+      <p class="footer-brand-desc">Professional bid and proposal writing services for businesses and organisations across Uganda and East Africa.</p>
+      <p class="footer-reg">Reg. No. 80034093238368 · Incorporated 12 Feb 2024<br/>Republic of Uganda · Companies Act 2012</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Tender Responses</a>
+      <a href="#services">Grant Proposals</a>
+      <a href="#services">RFP &amp; RFQ Writing</a>
+      <a href="#services">Expression of Interest</a>
+      <a href="#services">Bid Strategy Consulting</a>
+      <a href="#services">Proposal Review &amp; Editing</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#why">About Us</a>
+      <a href="#process">Our Process</a>
+      <a href="#sectors">Sectors We Serve</a>
+      <a href="#testimonials">Client Stories</a>
+      <a href="#" onclick="openModal();return false">Get a Free Quote</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>info.ishasheel@gmail.com</p>
+      <p><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 2.18a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>+256 702 698 181</p>
+      <p><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 2.18a2 2 0 012-2.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>+256 705 121 293</p>
+      <p><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Kampala, Uganda</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Isasheel Investments Limited. All rights reserved.</span>
+    <span>Kampala, Uganda · Reg. No. 80034093238368</span>
+  </div>
+</footer>
+
+<!-- CONTACT MODAL -->
+<div class="overlay" id="contactOverlay" onclick="overlayClick(event)">
+  <div class="modal" id="contactModal">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+    <h2>Get a Free Quote</h2>
+    <p class="modal-desc">Tell us about your bid opportunity. We respond within 24 hours — no obligation.</p>
+
+    <div id="errorMsg" class="error-msg"></div>
+
+    <div id="formBody">
+      <div class="fg-row">
+        <div class="fg"><label>Full Name *</label><input type="text" id="f-name" placeholder="Your full name"/></div>
+        <div class="fg"><label>Organisation *</label><input type="text" id="f-org" placeholder="Company / NGO name"/></div>
+      </div>
+      <div class="fg-row">
+        <div class="fg"><label>Email Address *</label><input type="email" id="f-email" placeholder="your@email.com"/></div>
+        <div class="fg"><label>Phone Number *</label><input type="tel" id="f-phone" placeholder="+256 700 000 000"/></div>
+      </div>
+      <div class="fg">
+        <label>Type of Service *</label>
+        <select id="f-type">
+          <option value="">Select a service...</option>
+          <option>Government Tender Response</option>
+          <option>Grant Proposal</option>
+          <option>RFP / RFQ Response</option>
+          <option>Expression of Interest (EOI)</option>
+          <option>Bid Strategy Consulting</option>
+          <option>Proposal Review &amp; Editing</option>
+          <option>Other — Please describe below</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Submission Deadline</label>
+        <input type="date" id="f-deadline"/>
+      </div>
+      <div class="fg">
+        <label>Tell Us About Your Opportunity *</label>
+        <textarea id="f-msg" placeholder="Describe the tender or grant, the issuing body, budget size, and any specific requirements or challenges you face..."></textarea>
+      </div>
+      <button class="submit-btn" id="submitBtn" onclick="submitForm()">Send My Request</button>
+      <p class="modal-footer-note">Confidential &amp; No Obligation · We respond within 24 hours</p>
+    </div>
+
+    <div class="success-box" id="successBox">
+      <div class="success-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <h3>Request Received!</h3>
+      <p>Thank you for reaching out. Our team at Isasheel Investments will review your opportunity and get back to you <strong>within 24 hours</strong>.</p>
+      <p style="margin-top:14px;font-size:13px;color:var(--muted)">In the meantime, feel free to call us directly:<br/><strong>+256 702 698 181 / +256 705 121 293</strong></p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===== EMAILJS SETUP =====
+   To activate email sending:
+   1. Go to https://www.emailjs.com and create a FREE account
+   2. Add a new Email Service (Gmail) — connect info.ishasheel@gmail.com
+   3. Create an Email Template with these variables:
+      {{from_name}}, {{from_org}}, {{from_email}}, {{from_phone}},
+      {{service_type}}, {{deadline}}, {{message}}, {{to_email}}
+   4. Copy your Public Key, Service ID, and Template ID below
+   ================================================= */
+var EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';   // e.g. 'abc123XYZ'
+var EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';   // e.g. 'service_xxxxxxx'
+var EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';  // e.g. 'template_xxxxxxx'
+var RECIPIENT_EMAIL     = 'info.ishasheel@gmail.com';
+
+(function(){
+  if(EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY'){
+    emailjs.init({publicKey: EMAILJS_PUBLIC_KEY});
+  }
+})();
+
+/* ===== NAV SCROLL ===== */
+window.addEventListener('scroll', function(){
+  document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 20);
+});
+
+/* ===== MOBILE MENU ===== */
+function toggleMenu(){
+  var m = document.getElementById('mobileMenu');
+  var open = m.style.display === 'block';
+  m.style.display = open ? 'none' : 'block';
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').style.display = 'none';
+}
+
+/* ===== MODAL ===== */
+function openModal(){
+  document.getElementById('contactOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(){
+  document.getElementById('contactOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function overlayClick(e){
+  if(e.target === document.getElementById('contactOverlay')) closeModal();
+}
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') closeModal();
+});
+
+/* ===== FORM SUBMISSION ===== */
+function showError(msg){
+  var el = document.getElementById('errorMsg');
+  el.textContent = msg;
+  el.style.display = 'block';
+  el.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+function hideError(){
+  document.getElementById('errorMsg').style.display = 'none';
+}
+
+function submitForm(){
+  hideError();
+  var name     = document.getElementById('f-name').value.trim();
+  var org      = document.getElementById('f-org').value.trim();
+  var email    = document.getElementById('f-email').value.trim();
+  var phone    = document.getElementById('f-phone').value.trim();
+  var type     = document.getElementById('f-type').value;
+  var deadline = document.getElementById('f-deadline').value;
+  var msg      = document.getElementById('f-msg').value.trim();
+
+  if(!name)  { showError('Please enter your full name.'); return; }
+  if(!org)   { showError('Please enter your organisation name.'); return; }
+  if(!email || !email.includes('@') || !email.includes('.')) { showError('Please enter a valid email address.'); return; }
+  if(!phone) { showError('Please enter your phone number so we can reach you quickly.'); return; }
+  if(!type)  { showError('Please select the type of service you need.'); return; }
+  if(!msg)   { showError('Please describe your bid opportunity so we can help you effectively.'); return; }
+
+  var btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+
+  /* If EmailJS is configured, send real email */
+  if(EMAILJS_PUBLIC_KEY !== 'YOUR_PUBLIC_KEY'){
+    var params = {
+      to_email:     RECIPIENT_EMAIL,
+      from_name:    name,
+      from_org:     org,
+      from_email:   email,
+      from_phone:   phone,
+      service_type: type,
+      deadline:     deadline || 'Not specified',
+      message:      msg
+    };
+    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, params)
+      .then(function(){
+        showSuccess();
+      }, function(err){
+        btn.disabled = false;
+        btn.textContent = 'Send My Request';
+        showError('Sorry, there was a problem sending your message. Please email us directly at info.ishasheel@gmail.com or call +256 702 698 181.');
+        console.error('EmailJS error:', err);
+      });
+  } else {
+    /* Fallback: open mailto if EmailJS not yet configured */
+    var subject = encodeURIComponent('Proposal Enquiry from ' + name + ' — ' + org);
+    var body = encodeURIComponent(
+      'Name: ' + name + '\n' +
+      'Organisation: ' + org + '\n' +
+      'Email: ' + email + '\n' +
+      'Phone: ' + phone + '\n' +
+      'Service Needed: ' + type + '\n' +
+      'Deadline: ' + (deadline || 'Not specified') + '\n\n' +
+      'Opportunity Details:\n' + msg
+    );
+    window.location.href = 'mailto:info.ishasheel@gmail.com?subject=' + subject + '&body=' + body;
+    showSuccess();
+  }
+}
+
+function showSuccess(){
+  document.getElementById('formBody').style.display = 'none';
+  document.getElementById('errorMsg').style.display = 'none';
+  document.getElementById('successBox').style.display = 'block';
+}
+</script>
+</body>
+</html>
